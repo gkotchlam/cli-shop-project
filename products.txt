@@ -1,0 +1,4 @@
+Laptop,1500,1
+Mouse,25,2
+Keyboard,50,3
+Headphones,100,4
